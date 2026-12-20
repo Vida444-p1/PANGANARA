@@ -1,0 +1,30 @@
+name: Sync Fork Otomatis
+
+on:
+  schedule:
+    # Jalan otomatis setiap 6 jam sekali
+    - cron: '0 */6 * * *'
+  # Agar bisa dijalankan manual untuk tes
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo sendiri
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Tarik dan gabungkan commit dari repo asli
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git remote add upstream https://github.com/Ahmad-Dzul-17/PANGANARA.git
+          git fetch upstream
+          git checkout main
+          git merge upstream/main --no-edit
+          git push origin main
