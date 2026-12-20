@@ -4,7 +4,6 @@ on:
   schedule:
     # Jalan otomatis setiap 6 jam sekali
     - cron: '0 */6 * * *'
-  # Agar bisa dijalankan manual untuk tes
   workflow_dispatch:
 
 permissions:
@@ -14,13 +13,10 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repo sendiri
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - name: Tarik dan gabungkan commit dari repo asli
+      - name: Clone, tarik, dan gabungkan commit dari repo asli
         run: |
+          git clone https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git repo
+          cd repo
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git remote add upstream https://github.com/Ahmad-Dzul-17/PANGANARA.git
