@@ -15,23 +15,36 @@
     </title>
 
     <link
+        rel="icon"
+        type="image/png"
+        href="../assets/favicon-panangaraku.png">
+
+    <link
         rel="stylesheet"
-        href="../css/login.css">
+        href="../css/login.css?v=20261216b">
 
 </head>
 
 <body>
 
-    <a
-        href="login.php"
-        class="back-button"
-    >
-        ← Kembali
-    </a>
+    <header class="auth-topbar">
 
-    <div class="login-brand">
-        Panganara.
-    </div>
+        <a href="../index.html" class="login-brand">
+            <img src="../assets/logo-panangaraku.png" alt="Logo panangaraku" width="40" height="40" class="brand-logo-img">
+            <span class="brand-lockup-text">
+                <span class="brand-name">PANANGARA</span>
+                <span class="brand-tagline">DATA KANDUNGAN PANGAN</span>
+            </span>
+        </a>
+
+        <a
+            href="login.php"
+            class="back-button"
+        >
+            ← Kembali
+        </a>
+
+    </header>
 
     <main class="login-page">
 
@@ -237,7 +250,7 @@
 
     </main>
 
-    <script src="../js/login.js"></script>
+    <script src="../js/login.js?v=20261216b"></script>
 
 </body>
 

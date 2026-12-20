@@ -19,13 +19,15 @@ foreach (array_slice(preg_split('/\s+/', trim($userName)), 0, 2) as $part) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personalisasi | Panganara</title>
-    <link rel="stylesheet" href="../css/personalisasi.css">
-    <link rel="stylesheet" href="../css/feature-common.css">
+    <title>Personalisasi | PANANGARA</title>
+    <link rel="stylesheet" href="../css/personalisasi.css?v=20261216b">
+    <link rel="icon" type="image/png" href="../assets/favicon-panangaraku.png">
+
+    <link rel="stylesheet" href="../css/feature-common.css?v=20261216b">
 </head>
 <body>
     <header class="feature-header simple-header">
-        <a href="cek-label.php" class="header-brand">Panganara.</a>
+        <a href="cek-label.php" class="header-brand"><img src="../assets/logo-panangaraku.png" alt="Logo panangaraku" width="40" height="40" class="brand-logo-img"><span class="brand-lockup-text"><span class="brand-name">PANANGARA</span><span class="brand-tagline">DATA KANDUNGAN PANGAN</span></span></a>
         <button type="button" class="profile-button" id="profileButton" aria-label="Buka profil">
             <span><?= htmlspecialchars($initials) ?></span>
         </button>
@@ -146,6 +148,6 @@ foreach (array_slice(preg_split('/\s+/', trim($userName)), 0, 2) as $part) {
         </form>
     </main>
 
-    <script src="../js/personalisasi.js"></script>
+    <script src="../js/personalisasi.js?v=20261216b"></script>
 </body>
 </html>

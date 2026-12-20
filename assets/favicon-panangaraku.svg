@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="App Icon panangaraku">
+  <rect width="120" height="120" rx="28" fill="#F7F3E9"/>
+  <rect x="2" y="2" width="116" height="116" rx="26" stroke="#2B4C38" stroke-opacity="0.14" stroke-width="2"/>
+  <g transform="translate(10, 10) scale(0.833)">
+    <path d="M22 28V88" stroke="#2B4C38" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M22 28H35" stroke="#2B4C38" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M22 88H34" stroke="#2B4C38" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="22" cy="28" r="4.2" fill="#F7F3E9" stroke="#2B4C38" stroke-width="3"/>
+    <circle cx="22" cy="58" r="4.2" fill="#F7F3E9" stroke="#2B4C38" stroke-width="3"/>
+    <circle cx="22" cy="88" r="4.2" fill="#F7F3E9" stroke="#2B4C38" stroke-width="3"/>
+    <rect x="28" y="47" width="4.5" height="24" rx="1.5" fill="#7D9B70"/>
+    <rect x="34.5" y="55" width="4.5" height="16" rx="1.5" fill="#A3653E"/>
+    <path d="M48 23H70C83.5 23 93 32 93 45.5C93 59 83.5 68 70 68H53V98H48V23Z" stroke="#A3653E" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M43 18H70C87.5 18 98.5 29 98.5 45.5C98.5 62 87.5 73 70 73H56.5V102H43V18Z" stroke="#2B4C38" stroke-width="3.6" stroke-linejoin="round"/>
+    <path d="M56.5 32.5H69C77.5 32.5 83.5 37.8 83.5 45.5C83.5 53.2 77.5 58.5 69 58.5H56.5V32.5Z" fill="#F7F3E9" stroke="#2B4C38" stroke-width="3.2" stroke-linejoin="round"/>
+    <rect x="59.5" y="48" width="4.5" height="10" rx="1" fill="#7D9B70"/>
+    <rect x="66" y="42" width="4.5" height="16" rx="1" fill="#A3653E"/>
+    <rect x="72.5" y="37" width="4.5" height="21" rx="1" fill="#7D9B70"/>
+    <rect x="79" y="44" width="4" height="14" rx="1" fill="#2B4C38"/>
+    <path d="M49 62C36 60 30 50 32 39C42 40 49 48 49 62Z" fill="#89A574" stroke="#2B4C38" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M77 45C78 27 91 17 107 18C106 34 95 45 77 45Z" fill="#7D9B70" stroke="#2B4C38" stroke-width="3.2" stroke-linejoin="round"/>
+    <circle cx="84" cy="82" r="14" fill="#F7F3E9" stroke="#2B4C38" stroke-width="4.4"/>
+    <path d="M94.5 92.5L106 104" stroke="#2B4C38" stroke-width="5.6" stroke-linecap="round"/>
+  </g>
+</svg>

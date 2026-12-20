@@ -1,14 +1,14 @@
 :root {
-    --white: #fffdf8;
-    --text: #292d28;
-    --muted: #77766f;
-    --brown: #8b6848;
-    --brown-dark: #705239;
-    --border: #ded6c8;
+    --white: #FFFDF8;
+    --text: #1E2220;
+    --muted: #5C625D;
+    --brown: #A3653E;
+    --brown-dark: #8A5230;
+    --border: #E2DACB;
     --red: #bd4637;
     --red-bg: #fff1ef;
-    --green: #587d5d;
-    --green-bg: #edf5ee;
+    --green: #2B4C38;
+    --green-bg: #E8F0EA;
     --yellow: #a87927;
     --yellow-bg: #fff7df;
 }
@@ -23,79 +23,14 @@ body {
     min-height: 100vh;
     background: var(--white);
     color: var(--text);
-    font-family:
-        Arial,
-        Helvetica,
-        sans-serif;
-}
-
-.fact-header {
-    height: 82px;
-    display: grid;
-    grid-template-columns:
-        1fr
-        auto
-        1fr;
-    align-items: center;
-    padding: 0 48px;
-    border-bottom:
-        1px solid var(--border);
-}
-
-.brand {
-    font-size: 22px;
-    font-weight: 700;
-    letter-spacing: -0.6px;
-}
-
-.main-nav {
-    display: flex;
-    gap: 38px;
-}
-
-.main-nav a {
-    position: relative;
-    color: var(--muted);
-    font-size: 14px;
-    font-weight: 600;
-    text-decoration: none;
-}
-
-.main-nav a.active,
-.main-nav a:hover {
-    color: var(--text);
-}
-
-.main-nav a.active::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: -10px;
-    height: 2px;
-    background: var(--brown);
-}
-
-.profile-button {
-    justify-self: end;
-    width: 40px;
-    height: 40px;
-    border: none;
-    border-radius: 50%;
-    background: var(--brown);
-    color: white;
-    font-weight: 700;
-    cursor: pointer;
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
 }
 
 .fact-app {
     grid-template-rows: minmax(0, 1fr);
-    height:
-        calc(100vh - 82px);
+    height: calc(100vh - 82px);
     display: grid;
-    grid-template-columns:
-        270px
-        1fr;
+    grid-template-columns: 270px 1fr;
 }
 
 .history-panel {
@@ -526,4 +461,4 @@ body {
     text-align: center;
 }
 
-@media(max-width:850px){.fact-app{grid-template-columns:1fr;height:calc(100vh - 68px)}.history-panel{display:none}.empty-state h1{font-size:34px}.messages{padding:30px 20px 155px}}@media(max-width:500px){.composer-wrapper{width:calc(100% - 25px);bottom:12px}.composer-note{display:none}.example-questions{flex-direction:column}.example-questions button{width:100%}}
+@media(max-width:900px){.fact-app{grid-template-columns:1fr;height:calc(100dvh - 96px);min-height:0}.chat-area{min-height:0}.history-panel{display:none}.empty-state{padding:24px 18px 135px}.empty-state h1{font-size:clamp(28px,7vw,36px)}.messages{padding:24px 18px 140px}}@media(max-width:600px){.fact-app{height:calc(100dvh - 92px)}.composer-wrapper{width:calc(100% - 24px);bottom:12px}.composer textarea{min-height:40px;padding:9px 8px;font-size:13px;overflow-y:hidden}.composer-note{display:none}.example-questions{flex-direction:column}.example-questions button{width:100%}}

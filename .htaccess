@@ -1,0 +1,25 @@
+DirectoryIndex index.html index.php
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block direct web access to sensitive config, database, storage data, and env files
+    RewriteRule ^(\.env|composer\.(json|lock)|Dockerfile|docker-compose\.yml)$ - [F,L]
+    RewriteRule ^(config|database|vendor|storage/data)/ - [F,L]
+
+    # Internal friendly route aliases (works at both root "/" in Docker and "/panganara/" in XAMPP)
+    RewriteRule ^dashboard/?$ pages/cek-label.php [L]
+    RewriteRule ^login/?$ pages/login.php [L]
+    RewriteRule ^register/?$ pages/register.php [L]
+    RewriteRule ^cek-label/?$ pages/cek-label.php [L]
+    RewriteRule ^cek-fakta/?$ pages/cek-fakta.php [L]
+    RewriteRule ^cek-berita/?$ pages/cek-berita.php [L]
+    RewriteRule ^personalisasi/?$ pages/personalisasi.php [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+    <FilesMatch "\.(css|js)$">
+        Header set Cache-Control "no-cache, must-revalidate"
+    </FilesMatch>
+</IfModule>

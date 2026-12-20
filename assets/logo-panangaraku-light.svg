@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="Logo panangaraku monochrome">
+  <!-- Left circuit / data-node stem -->
+  <path d="M22 28V88" stroke="#F7F3E9" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M22 28H35" stroke="#F7F3E9" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M22 88H34" stroke="#F7F3E9" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="22" cy="28" r="4.2" fill="#2B4C38" stroke="#F7F3E9" stroke-width="3"/>
+  <circle cx="22" cy="58" r="4.2" fill="#2B4C38" stroke="#F7F3E9" stroke-width="3"/>
+  <circle cx="22" cy="88" r="4.2" fill="#2B4C38" stroke="#F7F3E9" stroke-width="3"/>
+  <rect x="28" y="47" width="4.5" height="24" rx="1.5" fill="#F7F3E9" fill-opacity="0.65"/>
+  <rect x="34.5" y="55" width="4.5" height="16" rx="1.5" fill="#F7F3E9" fill-opacity="0.9"/>
+
+  <!-- Main stylized P structure -->
+  <path d="M43 18H70C87.5 18 98.5 29 98.5 45.5C98.5 62 87.5 73 70 73H56.5V102H43V18Z" stroke="#F7F3E9" stroke-width="3.8" stroke-linejoin="round"/>
+  <path d="M56.5 32.5H69C77.5 32.5 83.5 37.8 83.5 45.5C83.5 53.2 77.5 58.5 69 58.5H56.5V32.5Z" stroke="#F7F3E9" stroke-width="3.2" stroke-linejoin="round"/>
+
+  <!-- Nutrition bar chart -->
+  <rect x="59.5" y="48" width="4.5" height="10" rx="1" fill="#F7F3E9" fill-opacity="0.75"/>
+  <rect x="66" y="42" width="4.5" height="16" rx="1" fill="#F7F3E9"/>
+  <rect x="72.5" y="37" width="4.5" height="21" rx="1" fill="#F7F3E9" fill-opacity="0.85"/>
+  <rect x="79" y="44" width="4" height="14" rx="1" fill="#F7F3E9"/>
+
+  <!-- Leaves -->
+  <path d="M49 62C36 60 30 50 32 39C42 40 49 48 49 62Z" fill="#2B4C38" stroke="#F7F3E9" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M47 59C42 53 38 47 35 43" stroke="#F7F3E9" stroke-width="2" stroke-linecap="round"/>
+
+  <path d="M77 45C78 27 91 17 107 18C106 34 95 45 77 45Z" fill="#2B4C38" stroke="#F7F3E9" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M80 42C87 34 95 27 103 22" stroke="#F7F3E9" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Magnifying glass -->
+  <circle cx="84" cy="82" r="14" fill="#2B4C38" stroke="#F7F3E9" stroke-width="4.4"/>
+  <path d="M94.5 92.5L106 104" stroke="#F7F3E9" stroke-width="5.6" stroke-linecap="round"/>
+</svg>

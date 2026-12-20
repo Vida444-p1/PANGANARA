@@ -1,14 +1,15 @@
 :root {
-    --cream: #f7f2e8;
-    --white: #fffdf8;
-    --text: #292d28;
-    --muted: #77766f;
-    --brown: #8b6848;
-    --brown-dark: #705239;
-    --border: #ded6c8;
+    --cream: #F7F3E9;
+    --white: #FFFDF8;
+    --text: #1E2220;
+    --muted: #5C625D;
+    --brown: #A3653E;
+    --brown-dark: #8A5230;
+    --forest: #2B4C38;
+    --border: #E2DACB;
     --weak: #d95c4f;
     --medium: #d7a449;
-    --strong: #6f9b73;
+    --strong: #2B4C38;
 }
 
 * {
@@ -31,14 +32,23 @@ body {
         sans-serif;
 }
 
+.auth-topbar {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 24px 40px 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
 .back-button {
-    position: absolute;
-    top: 32px;
-    right: 42px;
     color: var(--muted);
     font-size: 14px;
     font-weight: 600;
     text-decoration: none;
+    white-space: nowrap;
     transition:
         color 0.2s ease,
         transform 0.2s ease;
@@ -50,21 +60,52 @@ body {
 }
 
 .login-brand {
-    position: absolute;
-    top: 32px;
-    left: 42px;
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
     color: var(--text);
-    font-size: 22px;
+    text-decoration: none;
+}
+
+.brand-logo-img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
+}
+
+.brand-lockup-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    line-height: 1.15;
+}
+
+.brand-name {
+    color: var(--text);
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    line-height: 1.1;
+}
+
+.brand-tagline {
+    margin-top: 0;
+    color: var(--forest);
+    font-size: 8.5px;
     font-weight: 700;
-    letter-spacing: -0.6px;
+    letter-spacing: 1.25px;
+    text-transform: uppercase;
+    line-height: 1.2;
 }
 
 .login-page {
-    min-height: 100vh;
+    min-height: calc(100vh - 90px);
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 100px 40px 60px;
+    padding: 24px 40px 60px;
 }
 
 .login-container {
@@ -306,9 +347,18 @@ body {
 }
 
 @media (max-width: 850px) {
+    .auth-topbar {
+        padding: 20px 24px 8px;
+    }
+
+    .login-page {
+        padding: 20px 24px 48px;
+        align-items: flex-start;
+    }
+
     .login-container {
         grid-template-columns: 1fr;
-        gap: 45px;
+        gap: 32px;
         max-width: 500px;
     }
 
@@ -322,34 +372,41 @@ body {
     }
 
     .login-intro h1 {
-        font-size: 52px;
+        font-size: clamp(36px, 8vw, 50px);
+        letter-spacing: -1.5px;
     }
 }
 
 @media (max-width: 600px) {
-    .login-brand {
-        top: 24px;
-        left: 24px;
-        font-size: 20px;
+    .auth-topbar {
+        padding: 16px 18px 6px;
     }
 
-    .back-button {
-        top: 25px;
-        right: 24px;
+    .brand-logo-img {
+        width: 34px;
+        height: 34px;
+    }
+
+    .brand-name {
+        font-size: 19px;
+    }
+
+    .brand-tagline {
+        font-size: 7.5px;
     }
 
     .login-page {
-        padding: 100px 20px 40px;
+        padding: 16px 18px 40px;
     }
 
     .login-card {
-        padding: 28px 22px;
+        padding: 24px 20px;
         border-radius: 15px;
     }
 
     .login-intro h1 {
-        font-size: 42px;
-        letter-spacing: -2px;
+        font-size: 34px;
+        letter-spacing: -1.4px;
     }
 
     .login-description {

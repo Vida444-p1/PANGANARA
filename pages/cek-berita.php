@@ -58,18 +58,20 @@ foreach (
         content="width=device-width, initial-scale=1.0"
     >
 
-    <title>Cek Berita | Panganara</title>
+    <title>Cek Berita | PANANGARA</title>
 
-    <link rel="stylesheet" href="../css/cek-berita.css">
+    <link rel="icon" type="image/png" href="../assets/favicon-panangaraku.png">
 
-    <link rel="stylesheet" href="../css/feature-common.css">
+    <link rel="stylesheet" href="../css/cek-berita.css?v=20261216b">
+
+    <link rel="stylesheet" href="../css/feature-common.css?v=20261216b">
 
 </head>
 
 <body>
 
         <header class="feature-header">
-        <a href="cek-label.php" class="header-brand">Panganara.</a>
+        <a href="cek-label.php" class="header-brand"><img src="../assets/logo-panangaraku.png" alt="Logo panangaraku" width="40" height="40" class="brand-logo-img"><span class="brand-lockup-text"><span class="brand-name">PANANGARA</span><span class="brand-tagline">DATA KANDUNGAN PANGAN</span></span></a>
         <nav class="feature-nav">
             <a href="cek-label.php">Cek Label</a>
             <a href="cek-fakta.php">Cek Fakta</a>
@@ -190,7 +192,7 @@ foreach (
 
     </main>
 
-    <script src="../js/cek-berita.js"></script>
+    <script src="../js/cek-berita.js?v=20261216b"></script>
 
 </body>
 
