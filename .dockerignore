@@ -1,0 +1,16 @@
+
+.env
+.env.*
+!.env.example
+
+.git
+.gitignore
+.vercel
+
+node_modules
+vendor
+
+storage/data
+storage/backups
+
+*.log
